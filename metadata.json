@@ -1,0 +1,5 @@
+{
+  "name": "SkyGuard ATM Radar",
+  "description": "A high-fidelity Air Traffic Management (ATM) radar simulation featuring 9-sector airspace, dynamic traffic, and realistic vector trajectories.",
+  "requestFramePermissions": []
+}
